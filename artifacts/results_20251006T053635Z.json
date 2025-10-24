@@ -1,0 +1,831 @@
+{
+  "scores": [
+    {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.955472923446357,
+      "context_precision": 0.8333333332916666
+    },
+    {
+      "faithfulness": NaN,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0
+    },
+    {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0
+    }
+  ],
+  "dataset": {
+    "samples": [
+      {
+        "user_input": "What is Generative AI?",
+        "retrieved_contexts": [
+          "Generative AI refers to artificial intelligence models that can generate new content such as text, images, audio, or code. These models learn patterns from large datasets and use that knowledge to create original outputs.",
+          "Generative AI is used in chatbots, code assistants, creative writing, drug discovery, and image generation. Companies use it to improve productivity, automate content creation, and assist decision-making.",
+          "The future of Generative AI involves more efficient models (smaller yet powerful), improved interpretability, multimodal systems (handling text, images, audio together), and better alignment with human values."
+        ],
+        "response": "Generative AI refers to artificial intelligence models that can generate new content like text, images, audio, or code by learning patterns from large datasets. It is used in various applications to improve productivity, automate content creation, and assist decision-making.",
+        "reference": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions."
+      },
+      {
+        "user_input": "What is Retrieval-Augmented Generation?",
+        "retrieved_contexts": [],
+        "response": "NOT_ENOUGH_CONTEXT",
+        "reference": "RAG combines a retriever that fetches relevant documents and a generator that uses them to produce grounded answers."
+      },
+      {
+        "user_input": "Explain embeddings in one sentence.",
+        "retrieved_contexts": [],
+        "response": "NOT_ENOUGH_CONTEXT",
+        "reference": "Embeddings are vector representations that map text into continuous numeric space so semantically similar texts are close."
+      }
+    ]
+  },
+  "binary_columns": [],
+  "cost_cb": null,
+  "traces": [
+    {
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.955472923446357,
+        "context_precision": 0.8333333332916666
+      }
+    },
+    {
+      "scores": {
+        "faithfulness": NaN,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.0
+      }
+    },
+    {
+      "scores": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.0
+      }
+    }
+  ],
+  "ragas_traces": {
+    "7fe3ae29-db73-420a-830a-c0ea66c7a251": {
+      "run_id": "7fe3ae29-db73-420a-830a-c0ea66c7a251",
+      "parent_run_id": null,
+      "name": "ragas evaluation",
+      "inputs": {},
+      "metadata": {
+        "type": {
+          "_value_": "evaluation",
+          "_name_": "EVALUATION",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 0
+        }
+      },
+      "outputs": {
+        "scores": [
+          {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.955472923446357,
+            "context_precision": 0.8333333332916666
+          },
+          {
+            "faithfulness": NaN,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0
+          },
+          {
+            "faithfulness": 1.0,
+            "answer_relevancy": 0.0,
+            "context_precision": 0.0
+          }
+        ]
+      },
+      "children": [
+        "afac5bde-9bac-49d1-a3a0-53a898619e2c",
+        "483a5314-2b55-40b3-9a43-fd00017c4798",
+        "a0cd5013-8046-419c-a7e6-8a25b52ab2e5"
+      ]
+    },
+    "afac5bde-9bac-49d1-a3a0-53a898619e2c": {
+      "run_id": "afac5bde-9bac-49d1-a3a0-53a898619e2c",
+      "parent_run_id": "7fe3ae29-db73-420a-830a-c0ea66c7a251",
+      "name": "row 0",
+      "inputs": {
+        "user_input": "What is Generative AI?",
+        "retrieved_contexts": [
+          "Generative AI refers to artificial intelligence models that can generate new content such as text, images, audio, or code. These models learn patterns from large datasets and use that knowledge to create original outputs.",
+          "Generative AI is used in chatbots, code assistants, creative writing, drug discovery, and image generation. Companies use it to improve productivity, automate content creation, and assist decision-making.",
+          "The future of Generative AI involves more efficient models (smaller yet powerful), improved interpretability, multimodal systems (handling text, images, audio together), and better alignment with human values."
+        ],
+        "reference_contexts": null,
+        "response": "Generative AI refers to artificial intelligence models that can generate new content like text, images, audio, or code by learning patterns from large datasets. It is used in various applications to improve productivity, automate content creation, and assist decision-making.",
+        "multi_responses": null,
+        "reference": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions.",
+        "rubrics": null
+      },
+      "metadata": {
+        "type": {
+          "_value_": "row",
+          "_name_": "ROW",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 2
+        },
+        "row_index": 0
+      },
+      "outputs": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.955472923446357,
+        "context_precision": 0.8333333332916666
+      },
+      "children": [
+        "52c84e85-f61e-4d1c-95a6-5898a6fe8976",
+        "df13acf7-8253-48db-ada9-11dc640c8d57",
+        "f529f9ea-7b78-4a2a-9d2d-e209bde4c82c"
+      ]
+    },
+    "483a5314-2b55-40b3-9a43-fd00017c4798": {
+      "run_id": "483a5314-2b55-40b3-9a43-fd00017c4798",
+      "parent_run_id": "7fe3ae29-db73-420a-830a-c0ea66c7a251",
+      "name": "row 1",
+      "inputs": {
+        "user_input": "What is Retrieval-Augmented Generation?",
+        "retrieved_contexts": [],
+        "reference_contexts": null,
+        "response": "NOT_ENOUGH_CONTEXT",
+        "multi_responses": null,
+        "reference": "RAG combines a retriever that fetches relevant documents and a generator that uses them to produce grounded answers.",
+        "rubrics": null
+      },
+      "metadata": {
+        "type": {
+          "_value_": "row",
+          "_name_": "ROW",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 2
+        },
+        "row_index": 1
+      },
+      "outputs": {
+        "faithfulness": NaN,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.0
+      },
+      "children": [
+        "1743a557-c270-47ec-b3c4-bdc18e819c20",
+        "f5363861-abab-4200-9ef2-5cb48b13ef63",
+        "c0698f2c-ac53-4cdb-be26-95423611949b"
+      ]
+    },
+    "a0cd5013-8046-419c-a7e6-8a25b52ab2e5": {
+      "run_id": "a0cd5013-8046-419c-a7e6-8a25b52ab2e5",
+      "parent_run_id": "7fe3ae29-db73-420a-830a-c0ea66c7a251",
+      "name": "row 2",
+      "inputs": {
+        "user_input": "Explain embeddings in one sentence.",
+        "retrieved_contexts": [],
+        "reference_contexts": null,
+        "response": "NOT_ENOUGH_CONTEXT",
+        "multi_responses": null,
+        "reference": "Embeddings are vector representations that map text into continuous numeric space so semantically similar texts are close.",
+        "rubrics": null
+      },
+      "metadata": {
+        "type": {
+          "_value_": "row",
+          "_name_": "ROW",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 2
+        },
+        "row_index": 2
+      },
+      "outputs": {
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.0,
+        "context_precision": 0.0
+      },
+      "children": [
+        "ffe39391-86e6-4491-82a7-405a3b065eb9",
+        "a5f06caf-e278-4017-a169-1074013db14e",
+        "7e136e57-16a0-40d1-815c-c18e9f147a2e"
+      ]
+    },
+    "52c84e85-f61e-4d1c-95a6-5898a6fe8976": {
+      "run_id": "52c84e85-f61e-4d1c-95a6-5898a6fe8976",
+      "parent_run_id": "afac5bde-9bac-49d1-a3a0-53a898619e2c",
+      "name": "faithfulness",
+      "inputs": {
+        "user_input": "What is Generative AI?",
+        "retrieved_contexts": [
+          "Generative AI refers to artificial intelligence models that can generate new content such as text, images, audio, or code. These models learn patterns from large datasets and use that knowledge to create original outputs.",
+          "Generative AI is used in chatbots, code assistants, creative writing, drug discovery, and image generation. Companies use it to improve productivity, automate content creation, and assist decision-making.",
+          "The future of Generative AI involves more efficient models (smaller yet powerful), improved interpretability, multimodal systems (handling text, images, audio together), and better alignment with human values."
+        ],
+        "response": "Generative AI refers to artificial intelligence models that can generate new content like text, images, audio, or code by learning patterns from large datasets. It is used in various applications to improve productivity, automate content creation, and assist decision-making."
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 1.0
+      },
+      "children": [
+        "0b32d390-1455-40d1-9913-ddcba3bea4cf",
+        "58ec7474-9e6d-4f2b-968f-19d449d9cb87"
+      ]
+    },
+    "df13acf7-8253-48db-ada9-11dc640c8d57": {
+      "run_id": "df13acf7-8253-48db-ada9-11dc640c8d57",
+      "parent_run_id": "afac5bde-9bac-49d1-a3a0-53a898619e2c",
+      "name": "answer_relevancy",
+      "inputs": {
+        "user_input": "What is Generative AI?",
+        "response": "Generative AI refers to artificial intelligence models that can generate new content like text, images, audio, or code by learning patterns from large datasets. It is used in various applications to improve productivity, automate content creation, and assist decision-making."
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 0.955472923446357
+      },
+      "children": [
+        "956417c9-f860-47bd-adef-fb372ab07d5f"
+      ]
+    },
+    "f529f9ea-7b78-4a2a-9d2d-e209bde4c82c": {
+      "run_id": "f529f9ea-7b78-4a2a-9d2d-e209bde4c82c",
+      "parent_run_id": "afac5bde-9bac-49d1-a3a0-53a898619e2c",
+      "name": "context_precision",
+      "inputs": {
+        "user_input": "What is Generative AI?",
+        "retrieved_contexts": [
+          "Generative AI refers to artificial intelligence models that can generate new content such as text, images, audio, or code. These models learn patterns from large datasets and use that knowledge to create original outputs.",
+          "Generative AI is used in chatbots, code assistants, creative writing, drug discovery, and image generation. Companies use it to improve productivity, automate content creation, and assist decision-making.",
+          "The future of Generative AI involves more efficient models (smaller yet powerful), improved interpretability, multimodal systems (handling text, images, audio together), and better alignment with human values."
+        ],
+        "reference": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions."
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 0.8333333332916666
+      },
+      "children": [
+        "b991fcdb-2a4f-4c5d-95d3-f9dc79b15687",
+        "76d44fae-6ad5-413b-aa32-3e4cbcc43cfe",
+        "8bb00c58-c22b-4ddc-a11a-56de8d0cb69e"
+      ]
+    },
+    "1743a557-c270-47ec-b3c4-bdc18e819c20": {
+      "run_id": "1743a557-c270-47ec-b3c4-bdc18e819c20",
+      "parent_run_id": "483a5314-2b55-40b3-9a43-fd00017c4798",
+      "name": "faithfulness",
+      "inputs": {
+        "user_input": "What is Retrieval-Augmented Generation?",
+        "retrieved_contexts": [],
+        "response": "NOT_ENOUGH_CONTEXT"
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": NaN
+      },
+      "children": [
+        "44e78b62-a2cf-44a0-83a4-653c822471a8"
+      ]
+    },
+    "f5363861-abab-4200-9ef2-5cb48b13ef63": {
+      "run_id": "f5363861-abab-4200-9ef2-5cb48b13ef63",
+      "parent_run_id": "483a5314-2b55-40b3-9a43-fd00017c4798",
+      "name": "answer_relevancy",
+      "inputs": {
+        "user_input": "What is Retrieval-Augmented Generation?",
+        "response": "NOT_ENOUGH_CONTEXT"
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 0.0
+      },
+      "children": [
+        "d80fdfb0-dc87-4251-9976-1bd44b0ca40a"
+      ]
+    },
+    "c0698f2c-ac53-4cdb-be26-95423611949b": {
+      "run_id": "c0698f2c-ac53-4cdb-be26-95423611949b",
+      "parent_run_id": "483a5314-2b55-40b3-9a43-fd00017c4798",
+      "name": "context_precision",
+      "inputs": {
+        "user_input": "What is Retrieval-Augmented Generation?",
+        "retrieved_contexts": [],
+        "reference": "RAG combines a retriever that fetches relevant documents and a generator that uses them to produce grounded answers."
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 0.0
+      },
+      "children": []
+    },
+    "ffe39391-86e6-4491-82a7-405a3b065eb9": {
+      "run_id": "ffe39391-86e6-4491-82a7-405a3b065eb9",
+      "parent_run_id": "a0cd5013-8046-419c-a7e6-8a25b52ab2e5",
+      "name": "faithfulness",
+      "inputs": {
+        "user_input": "Explain embeddings in one sentence.",
+        "retrieved_contexts": [],
+        "response": "NOT_ENOUGH_CONTEXT"
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 1.0
+      },
+      "children": [
+        "f1220d4d-65a7-43c9-8d99-5fd19e17fc90",
+        "bf6121b9-e3c8-4427-9317-37bd81520f55"
+      ]
+    },
+    "a5f06caf-e278-4017-a169-1074013db14e": {
+      "run_id": "a5f06caf-e278-4017-a169-1074013db14e",
+      "parent_run_id": "a0cd5013-8046-419c-a7e6-8a25b52ab2e5",
+      "name": "answer_relevancy",
+      "inputs": {
+        "user_input": "Explain embeddings in one sentence.",
+        "response": "NOT_ENOUGH_CONTEXT"
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 0.0
+      },
+      "children": [
+        "34aec161-7e34-4385-99d5-9fecca71fb75"
+      ]
+    },
+    "7e136e57-16a0-40d1-815c-c18e9f147a2e": {
+      "run_id": "7e136e57-16a0-40d1-815c-c18e9f147a2e",
+      "parent_run_id": "a0cd5013-8046-419c-a7e6-8a25b52ab2e5",
+      "name": "context_precision",
+      "inputs": {
+        "user_input": "Explain embeddings in one sentence.",
+        "retrieved_contexts": [],
+        "reference": "Embeddings are vector representations that map text into continuous numeric space so semantically similar texts are close."
+      },
+      "metadata": {
+        "type": {
+          "_value_": "metric",
+          "_name_": "METRIC",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 1
+        }
+      },
+      "outputs": {
+        "output": 0.0
+      },
+      "children": []
+    },
+    "0b32d390-1455-40d1-9913-ddcba3bea4cf": {
+      "run_id": "0b32d390-1455-40d1-9913-ddcba3bea4cf",
+      "parent_run_id": "52c84e85-f61e-4d1c-95a6-5898a6fe8976",
+      "name": "statement_generator_prompt",
+      "inputs": {
+        "data": {
+          "question": "What is Generative AI?",
+          "answer": "Generative AI refers to artificial intelligence models that can generate new content like text, images, audio, or code by learning patterns from large datasets. It is used in various applications to improve productivity, automate content creation, and assist decision-making."
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "statements": [
+              "Generative AI refers to artificial intelligence models.",
+              "Generative AI models can generate new content.",
+              "New content can include text, images, audio, or code.",
+              "Generative AI models learn patterns from large datasets.",
+              "Generative AI is used in various applications.",
+              "Generative AI improves productivity.",
+              "Generative AI automates content creation.",
+              "Generative AI assists in decision-making."
+            ]
+          }
+        ]
+      },
+      "children": []
+    },
+    "956417c9-f860-47bd-adef-fb372ab07d5f": {
+      "run_id": "956417c9-f860-47bd-adef-fb372ab07d5f",
+      "parent_run_id": "df13acf7-8253-48db-ada9-11dc640c8d57",
+      "name": "response_relevance_prompt",
+      "inputs": {
+        "data": {
+          "response": "Generative AI refers to artificial intelligence models that can generate new content like text, images, audio, or code by learning patterns from large datasets. It is used in various applications to improve productivity, automate content creation, and assist decision-making."
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "question": "What is generative AI and what are its applications?",
+            "noncommittal": 0
+          },
+          {
+            "question": "What is generative AI and how is it used?",
+            "noncommittal": 0
+          },
+          {
+            "question": "What is generative AI and how is it used?",
+            "noncommittal": 0
+          }
+        ]
+      },
+      "children": []
+    },
+    "b991fcdb-2a4f-4c5d-95d3-f9dc79b15687": {
+      "run_id": "b991fcdb-2a4f-4c5d-95d3-f9dc79b15687",
+      "parent_run_id": "f529f9ea-7b78-4a2a-9d2d-e209bde4c82c",
+      "name": "context_precision_prompt",
+      "inputs": {
+        "data": {
+          "question": "What is Generative AI?",
+          "context": "Generative AI refers to artificial intelligence models that can generate new content such as text, images, audio, or code. These models learn patterns from large datasets and use that knowledge to create original outputs.",
+          "answer": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions."
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "reason": "The provided context was useful in arriving at the given answer. It defines Generative AI and explains its functionality, which aligns closely with the answer provided.",
+            "verdict": 1
+          }
+        ]
+      },
+      "children": []
+    },
+    "44e78b62-a2cf-44a0-83a4-653c822471a8": {
+      "run_id": "44e78b62-a2cf-44a0-83a4-653c822471a8",
+      "parent_run_id": "1743a557-c270-47ec-b3c4-bdc18e819c20",
+      "name": "statement_generator_prompt",
+      "inputs": {
+        "data": {
+          "question": "What is Retrieval-Augmented Generation?",
+          "answer": "NOT_ENOUGH_CONTEXT"
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "statements": []
+          }
+        ]
+      },
+      "children": []
+    },
+    "d80fdfb0-dc87-4251-9976-1bd44b0ca40a": {
+      "run_id": "d80fdfb0-dc87-4251-9976-1bd44b0ca40a",
+      "parent_run_id": "f5363861-abab-4200-9ef2-5cb48b13ef63",
+      "name": "response_relevance_prompt",
+      "inputs": {
+        "data": {
+          "response": "NOT_ENOUGH_CONTEXT"
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "question": "What can you tell me about the situation?",
+            "noncommittal": 1
+          },
+          {
+            "question": "What can you tell me about the situation?",
+            "noncommittal": 1
+          },
+          {
+            "question": "What information do you need to provide a response?",
+            "noncommittal": 1
+          }
+        ]
+      },
+      "children": []
+    },
+    "f1220d4d-65a7-43c9-8d99-5fd19e17fc90": {
+      "run_id": "f1220d4d-65a7-43c9-8d99-5fd19e17fc90",
+      "parent_run_id": "ffe39391-86e6-4491-82a7-405a3b065eb9",
+      "name": "statement_generator_prompt",
+      "inputs": {
+        "data": {
+          "question": "Explain embeddings in one sentence.",
+          "answer": "NOT_ENOUGH_CONTEXT"
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "statements": [
+              "There is not enough context provided to explain embeddings."
+            ]
+          }
+        ]
+      },
+      "children": []
+    },
+    "34aec161-7e34-4385-99d5-9fecca71fb75": {
+      "run_id": "34aec161-7e34-4385-99d5-9fecca71fb75",
+      "parent_run_id": "a5f06caf-e278-4017-a169-1074013db14e",
+      "name": "response_relevance_prompt",
+      "inputs": {
+        "data": {
+          "response": "NOT_ENOUGH_CONTEXT"
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "question": "What information do you need to provide a clear answer?",
+            "noncommittal": 1
+          },
+          {
+            "question": "What information do you need to provide a specific answer?",
+            "noncommittal": 1
+          },
+          {
+            "question": "What information do you have about the topic?",
+            "noncommittal": 1
+          }
+        ]
+      },
+      "children": []
+    },
+    "bf6121b9-e3c8-4427-9317-37bd81520f55": {
+      "run_id": "bf6121b9-e3c8-4427-9317-37bd81520f55",
+      "parent_run_id": "ffe39391-86e6-4491-82a7-405a3b065eb9",
+      "name": "n_l_i_statement_prompt",
+      "inputs": {
+        "data": {
+          "context": "",
+          "statements": [
+            "There is not enough context provided to explain embeddings."
+          ]
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "statements": [
+              {
+                "statement": "There is not enough context provided to explain embeddings.",
+                "reason": "The context is empty, which implies that there is indeed not enough information to explain embeddings.",
+                "verdict": 1
+              }
+            ]
+          }
+        ]
+      },
+      "children": []
+    },
+    "76d44fae-6ad5-413b-aa32-3e4cbcc43cfe": {
+      "run_id": "76d44fae-6ad5-413b-aa32-3e4cbcc43cfe",
+      "parent_run_id": "f529f9ea-7b78-4a2a-9d2d-e209bde4c82c",
+      "name": "context_precision_prompt",
+      "inputs": {
+        "data": {
+          "question": "What is Generative AI?",
+          "context": "Generative AI is used in chatbots, code assistants, creative writing, drug discovery, and image generation. Companies use it to improve productivity, automate content creation, and assist decision-making.",
+          "answer": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions."
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "reason": "The context provides relevant information about the applications and uses of Generative AI, which supports the understanding of what Generative AI is. However, it does not explicitly define Generative AI as stated in the answer. Therefore, while the context is somewhat related, it does not directly lead to the specific definition provided in the answer.",
+            "verdict": 0
+          }
+        ]
+      },
+      "children": []
+    },
+    "58ec7474-9e6d-4f2b-968f-19d449d9cb87": {
+      "run_id": "58ec7474-9e6d-4f2b-968f-19d449d9cb87",
+      "parent_run_id": "52c84e85-f61e-4d1c-95a6-5898a6fe8976",
+      "name": "n_l_i_statement_prompt",
+      "inputs": {
+        "data": {
+          "context": "Generative AI refers to artificial intelligence models that can generate new content such as text, images, audio, or code. These models learn patterns from large datasets and use that knowledge to create original outputs.\nGenerative AI is used in chatbots, code assistants, creative writing, drug discovery, and image generation. Companies use it to improve productivity, automate content creation, and assist decision-making.\nThe future of Generative AI involves more efficient models (smaller yet powerful), improved interpretability, multimodal systems (handling text, images, audio together), and better alignment with human values.",
+          "statements": [
+            "Generative AI refers to artificial intelligence models.",
+            "Generative AI models can generate new content.",
+            "New content can include text, images, audio, or code.",
+            "Generative AI models learn patterns from large datasets.",
+            "Generative AI is used in various applications.",
+            "Generative AI improves productivity.",
+            "Generative AI automates content creation.",
+            "Generative AI assists in decision-making."
+          ]
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "statements": [
+              {
+                "statement": "Generative AI refers to artificial intelligence models.",
+                "reason": "The context explicitly defines Generative AI as referring to artificial intelligence models.",
+                "verdict": 1
+              },
+              {
+                "statement": "Generative AI models can generate new content.",
+                "reason": "The context states that Generative AI models can generate new content.",
+                "verdict": 1
+              },
+              {
+                "statement": "New content can include text, images, audio, or code.",
+                "reason": "The context specifies that the new content generated by Generative AI can include text, images, audio, or code.",
+                "verdict": 1
+              },
+              {
+                "statement": "Generative AI models learn patterns from large datasets.",
+                "reason": "The context mentions that these models learn patterns from large datasets.",
+                "verdict": 1
+              },
+              {
+                "statement": "Generative AI is used in various applications.",
+                "reason": "The context lists several applications of Generative AI, confirming that it is used in various fields.",
+                "verdict": 1
+              },
+              {
+                "statement": "Generative AI improves productivity.",
+                "reason": "The context states that companies use Generative AI to improve productivity.",
+                "verdict": 1
+              },
+              {
+                "statement": "Generative AI automates content creation.",
+                "reason": "The context mentions that Generative AI is used to automate content creation.",
+                "verdict": 1
+              },
+              {
+                "statement": "Generative AI assists in decision-making.",
+                "reason": "The context states that Generative AI is used to assist in decision-making.",
+                "verdict": 1
+              }
+            ]
+          }
+        ]
+      },
+      "children": []
+    },
+    "8bb00c58-c22b-4ddc-a11a-56de8d0cb69e": {
+      "run_id": "8bb00c58-c22b-4ddc-a11a-56de8d0cb69e",
+      "parent_run_id": "f529f9ea-7b78-4a2a-9d2d-e209bde4c82c",
+      "name": "context_precision_prompt",
+      "inputs": {
+        "data": {
+          "question": "What is Generative AI?",
+          "context": "The future of Generative AI involves more efficient models (smaller yet powerful), improved interpretability, multimodal systems (handling text, images, audio together), and better alignment with human values.",
+          "answer": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions."
+        }
+      },
+      "metadata": {
+        "type": {
+          "_value_": "ragas_prompt",
+          "_name_": "RAGAS_PROMPT",
+          "__objclass__": "{'_generate_next_value_': <function Enum._generate_next_value_ at 0x000001CFF8C46160>, '__module__': 'ragas.callbacks', '_new_member_': <built-in method __new__ of type object at 0x00007FFAEE07C330>, '_use_args_': False, '_member_names_': ['EVALUATION', 'METRIC', 'ROW', 'RAGAS_PROMPT'], '_member_map_': {'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_value2member_map_': {'evaluation': <ChainType.EVALUATION: 'evaluation'>, 'metric': <ChainType.METRIC: 'metric'>, 'row': <ChainType.ROW: 'row'>, 'ragas_prompt': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>}, '_unhashable_values_': [], '_member_type_': <class 'object'>, '_value_repr_': None, '__doc__': None, 'EVALUATION': <ChainType.EVALUATION: 'evaluation'>, 'METRIC': <ChainType.METRIC: 'metric'>, 'ROW': <ChainType.ROW: 'row'>, 'RAGAS_PROMPT': <ChainType.RAGAS_PROMPT: 'ragas_prompt'>, '__new__': <function Enum.__new__ at 0x000001CFF8C46020>}",
+          "_sort_order_": 3
+        }
+      },
+      "outputs": {
+        "output": [
+          {
+            "reason": "The context provides insights into the future developments and characteristics of Generative AI, which supports the understanding of what Generative AI is, as mentioned in the answer. However, it does not directly define Generative AI itself.",
+            "verdict": 1
+          }
+        ]
+      },
+      "children": []
+    }
+  },
+  "run_id": null
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "question": "What is Generative AI?",
+    "reference": "Generative AI refers to models that generate new content (text, images, code) from learned data distributions.",
+    "contexts": [],
+    "retrieved_contexts": [],
+    "response": ""
+  },
+  {
+    "question": "What is Retrieval-Augmented Generation?",
+    "reference": "RAG combines a retriever that fetches relevant documents and a generator that uses them to produce grounded answers.",
+    "contexts": [],
+    "retrieved_contexts": [],
+    "response": ""
+  },
+  {
+    "question": "Explain embeddings in one sentence.",
+    "reference": "Embeddings are vector representations that map text into continuous numeric space so semantically similar texts are close.",
+    "contexts": [],
+    "retrieved_contexts": [],
+    "response": ""
+  }
+]
